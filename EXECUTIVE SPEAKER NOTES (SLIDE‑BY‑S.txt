@@ -4,8 +4,8 @@ SLIDE 1 — TITLE
 Airline On‑Time Performance & Reliability Control Tower
 
 
-Today I’ll walk you through how we can improve airline on‑time performance by applying a control‑tower view to operations.
-This project focuses on understanding why delays happen, where they originate, and how operations teams can intervene proactively — not reactively.
+Today I’ll walk you through how we can improve airline on time performance by applying a control‑tower view to operations.
+This project focuses on understanding why delays happen, where they originate, and how operations teams can intervene proactively not reactively.
 
  SLIDE 2 — BUSINESS CONTEXT & OBJECTIVE
 Business Problem
@@ -14,7 +14,7 @@ Business Problem
 Airline delays are rarely caused by a single issue. They are typically the result of compounding effects,  late inbound aircraft, congested airports, and tight turnaround windows.
 The challenge for leadership is not a lack of data, but a lack of clear visibility into the true drivers of delay across the network.
 
-The objective of this work was to build a control‑tower view that identifies those drivers and enables earlier, smarter operational decisions to protect departure performance.
+The objective of this work was to build a control tower view that identifies those drivers and enables earlier, smarter operational decisions to protect departure performance.
 
 
 SLIDE 3 — DATA & ANALYTICAL APPROACH
@@ -22,7 +22,7 @@ Data & Methodology
 
 
 To support this, we integrated flight operations data, airport performance metrics, and weather indicators into a single analytical view.
-The focus was not advanced modelling, but operational clarity , defining the right KPIs, analysing root causes, and translating insights into management‑ready dashboards.
+The focus was not advanced modelling, but operational clarity , defining the right KPIs, analysing root causes, and translating insights into management ready dashboards.
 This ensures the outputs are actionable for operations leadership, not just analytically interesting.
 
 
@@ -31,10 +31,10 @@ Operational KPIs
 
 
 We anchored the analysis around four operational KPIs that airline executives already understand and use.
-D15 rate captures customer‑visible punctuality.
+D15 rate captures customer visible punctuality.
 Average departure delay quantifies operational impact.
 Delay propagation shows how much disruption spreads across the network.
-And turnaround overruns highlight ground‑operation pressure points.
+And turnaround overruns highlight ground operation pressure points.
 Together, these create a shared language between data teams and operations leaders.
 
 
