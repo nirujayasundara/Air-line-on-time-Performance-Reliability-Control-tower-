@@ -3,7 +3,7 @@
 #  Airline On Time Performance & Reliability Control Tower
 
 ##  Project Overview
-This project analyzes airline operational performance with a focus on departure delays, turnaround efficiency, and delay propagation. Inspired by real-world airline operations, the goal is to build a control tower dashboard that enables proactive decision-making and improves on-time performance.
+This project analyzes 75,000+ flight records airline operational performance with a focus on departure delays, turnaround efficiency, and delay propagation. Inspired by real-world airline operations, the goal is to build a control tower dashboard that enables proactive decision-making and improves on-time performance.
 
 ---
 
